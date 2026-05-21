@@ -1,0 +1,472 @@
+﻿<!DOCTYPE html>
+<html lang="da" translate="no" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<meta charset="utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta name="google" content="notranslate">
+	<title>1stx221-FYS/A-19052022</title>
+	<link rel="stylesheet" href="css/style.css" type="text/css" />
+	<script src="js/jquery.js"></script>
+	<script src="js/jquery-ui.js"></script>
+	<script src="js/uvm-top-logos.js"></script>
+	<script src="js/uvm_html5_opgave_samlet.js"></script>
+	<script src="js/jquery.mousewheel.js"></script>
+	<script type="text/javascript" src="js/flowtype.js"></script>
+	<script type="text/javascript" src="js/video-player-subtitles.js"></script>
+	<script type="text/javascript" src="js/browser-detect.js"></script>
+	<script type="text/javascript" src="js/video-player-samlet.js"></script>
+	<script type="text/javascript" src="js/audio-player.js"></script>
+	<script src="js/imageSlider.js"></script>
+	<script type="text/javascript" src="js/jquery.tooltip.js"></script>
+	<style>
+		table.border,
+		table.border th,
+		table.border td {
+			border: 1px solid black;
+			border-collapse: collapse;
+		}
+
+		th,
+		td {
+			padding: 5px;
+			text-align: left;
+		}
+
+		#assignment1-box,
+		#assignment2-box {
+			font-size: 95%;
+		}
+
+		#assignment1-box div p {
+			text-indent: -20px;
+			margin: 0 0 0 20px
+		}
+
+		a.bilag {
+			color: #2252a2;
+		}
+	</style>
+</head>
+
+<body data-taskid="1stx221-FYS/A-19052022" data-fag="stx" style="visibility:hidden">
+	<div class="wrapper">
+		<div class="top">
+			<div id="uvmLogo"><img src="images/uvm_logo_stuk.png" alt="logo" /></div>
+		</div>
+		<!--End Top-->
+		<div class="main">
+			<div id="menuWrapper">
+				<div id="menu">
+				</div> <!-- END MENU -->
+				<div id="taskNumber">&nbsp;</div>
+			</div>
+			<div id="content">
+				<!--Forside-->
+				<div class="PAGE" data-id="1" data-parentid="0" data-layout="0" data-menutekst="Forside">
+					<div style="height:95px;">&nbsp;</div>
+					<div style="height:305px;">
+						<hr style="margin-bottom: 20px; border-bottom: 1px solid black; border-top: 0px solid black; width: 200px" align="left" />
+						<div style="font-size: 1.7em; font-weight: bold; padding: 5px 0 5px 0;">Fysik A</div>
+						<hr style="margin-top: 20px; border-bottom: 1px solid black; border-top: 0px; width: 455px;" align="left" />
+						<br /><br /><br />
+					</div>
+					Torsdag den 19. maj 2022
+					<br />
+					kl. 09.00-14.00
+				</div>
+
+
+				<!--Mellemrum-->
+				<div class="PAGE" data-id="2" data-parentid="0" data-layout="0" data-menutekst=""></div>
+
+
+				<!--Opgaver-->
+				<div class="PAGE" data-id="3" data-parentid="0" data-layout="0" data-menutekst="Opgaver">
+					<h1>Opgaver</h1>
+					<br />
+					Opgavesættet består af 7 opgaver med tilsammen 15 spørgsmål.
+					<br />
+					Svarene på de stillede spørgsmål indgår med samme vægt i vurderingen.
+					<br /><br />
+					Der er 2 bilag.
+					<br /><br /><br />
+					<strong>Opgaverne</strong>
+					<br /><br />
+					<a href="#" onclick="UVM.view.funcLoadContent(4,0);  UVM.view.funcLoadMenu(4, 3)">Opgave 1</a>: Tågekøling<br /><br />
+					<a href="#" onclick="UVM.view.funcLoadContent(5,0);  UVM.view.funcLoadMenu(5, 3)">Opgave 2</a>: Perovskit-solceller<br /><br />
+					<a href="#" onclick="UVM.view.funcLoadContent(6,0);  UVM.view.funcLoadMenu(6, 3)">Opgave 3</a>: Halveringstid for <sup style="font-size:65%; line-height: 0.4em;">124</sup>Xe<br /><br />
+					<a href="#" onclick="UVM.view.funcLoadContent(7,0);  UVM.view.funcLoadMenu(7, 3)">Opgave 4</a>: Satellitten SPOT-5<br /><br />
+					<a href="#" onclick="UVM.view.funcLoadContent(8,0);  UVM.view.funcLoadMenu(8, 3)">Opgave 5</a>: Stor gynge<br /><br />
+					<a href="#" onclick="UVM.view.funcLoadContent(9,0);  UVM.view.funcLoadMenu(9, 3)">Opgave 6</a>: Trampe<br /><br />
+					<a href="#" onclick="UVM.view.funcLoadContent(10,0);  UVM.view.funcLoadMenu(10, 3)">Opgave 7</a>: Tændrør
+					<br /><br /><br /><br />
+					Følgende hjælpemidler forudsættes:
+					<br />
+					Databog fysik kemi (F&K Forlaget), 11. udgave (2007) eller senere udgave.
+					<br /><br /><br /><br />
+				</div>
+
+				<!--Opgave 1-->
+				<div class="PAGE" data-id="4" data-parentid="3" data-layout="0" data-menutekst="Opgave 1">
+					<h1>Opgave 1: Tågekøling</h1>
+					<br />
+					<img src="files/194089_billede_opg1.jpg" alt="" style="width: 70%; margin-left:15%;">
+					<div style="font-size: 90%; line-height: 1.1em; width: 80%; margin-left: 10%; margin-right: 10%;">
+						<i>Ved tågekøling blæses en tåge bestående af meget små vanddråber ud i luften. Når dråberne fordamper, bliver luften afkølet. Tågekøling anvendes bl.a. på udendørs restauranter. </i>
+					</div>
+					<br /><br />
+					Et anlæg til tågekøling omsætter elektrisk energi med effekten <span style="display: inline-block;">350 W.</span> På en varm dag kører anlægget i 4,5 time.
+					<br /><br />
+					<table style="width: 100%;">
+						<tr>
+							<td style="width: 4%; vertical-align: text-top;">&nbsp;</td>
+							<td style="width: 3%; vertical-align: text-top;">a)</td>
+							<td>Beregn, hvor meget elektrisk energi anlægget omsætter på 4,5 time.</td>
+						</tr>
+					</table>
+					<br />
+					Når anlægget kører, blæses 65 kg vanddråber ud i luften hver time. Ved fordampningen af vanddråberne afkøles luften fra <span style="display: inline-block;">30 &deg;C</span> til <span style="display: inline-block;">22 &deg;C.</span>
+					<br /><br />
+					<table style="width: 100%;">
+						<tr>
+							<td style="width: 4%; vertical-align: text-top;">&nbsp;</td>
+							<td style="width: 3%; vertical-align: text-top;">b)</td>
+							<td>Vurdér massen af den luftmængde, der afkøles hver time.</td>
+						</tr>
+					</table>
+					<br /><br /><br /><br />
+				</div>
+
+
+				<!--Opgave 2-->
+				<div class="PAGE" data-id="5" data-parentid="3" data-layout="0" data-menutekst="Opgave 2">
+					<h1>Opgave 2: Perovskit-solceller</h1>
+					<br />
+					<img src="files/194089_billede_opg2.png" alt="" style="width: 40%; margin-left:30%;">
+					<br />
+					<div style="font-size: 90%; line-height: 1.1em; width: 80%; margin-left: 10%; margin-right: 10%;">
+						<i>Solceller lavet af perovskit kan fremstilles meget tynde og fleksible, så de kan bruges på nye måder. Tolagssolceller lavet af både et lag perovskit og et lag silicium kan opnå højere nyttevirkning end traditionelle rene siliciumsolceller.</i>
+					</div>
+					<br /><br />
+					En solcelle leverer elektrisk strøm ved, at sollysets fotoner tilfører den energi. I en perovskit-solcelle sker dette, hvis fotonens energi er større end 2,69 &middot; 10<sup style="font-size:65%; line-height: 0.4em; margin-right: 1px;">-19</sup> J.
+					<br /><br />
+					<table style="width: 100%;">
+						<tr>
+							<td style="width: 4%; vertical-align: text-top;">&nbsp;</td>
+							<td style="width: 3%; vertical-align: text-top;">a)</td>
+							<td>Bestem bølgelængden for en foton med energien 2,69 &middot; 10<sup style="font-size:65%; line-height: 0.4em; margin-right: 1px;">-19</sup> J.</td>
+						</tr>
+					</table>
+					<br />
+					Et forskerhold fremstillede i 2020 en perovskit-solcelle med en god nyttevirkning.
+					<br />
+					For at bestemme karakteristikken af solcellen måltes sammenhørende værdier for spændingsfaldet <i>U</i> over solcellen og strømstyrken <i>I</i> gennem solcellen. Solcellen modtog energi med effekten <span style="display: inline-block;">0,105 W.</span>
+					<br />
+					Resultaterne fra målingen er vist i bilaget <i>Solcelle</i>.
+					<br /><br />
+					<table style="width: 100%;">
+						<tr>
+							<td style="width: 4%; vertical-align: text-top;">&nbsp;</td>
+							<td style="width: 3%; vertical-align: text-top;">b)</td>
+							<td>
+								Bestem den maksimale elektriske effekt, som solcellen leverede. 
+								<br />
+								Bestem solcellens maksimale nyttevirkning.
+							</td>
+						</tr>
+					</table>
+					<br /><br /><br /><br />
+				</div>
+
+				<!--Opgave 3-->
+				<div class="PAGE" data-id="6" data-parentid="3" data-layout="0" data-menutekst="Opgave 3">
+					<h1>Opgave 3: Halveringstid for <sup style="font-size:65%; line-height: 0.4em; margin-right: 1px;">124</sup>Xe</h1>
+					<br />
+					<img src="files/194089_billede_opg3.jpg" alt="" style="width: 60%; margin-left:20%;">
+					<br />
+					<div style="font-size: 90%; line-height: 1.1em; width: 80%; margin-left: 10%; margin-right: 10%;">
+						<i>Xenon1t var en detektor konstrueret med henblik på at detektere mørkt stof. Detektoren indeholdt flydende xenon og kunne bruges til at bestemme hyppigheden af meget sjældne begivenheder, fx henfald af xenonisotopen <sup style="font-size:65%; line-height: 0.4em; margin-right: 1px;">124</sup>Xe.</i>
+					</div>
+					<br /><br />
+					Detektoren Xenon1t indeholdt 3200 kg flydende xenon med densitet 2862 kg/m<sup style="font-size:65%; line-height: 0.4em; margin-right: 1px;">3</sup>.
+					<br /><br />
+					<table style="width: 100%;">
+						<tr>
+							<td style="width: 4%; vertical-align: text-top;">&nbsp;</td>
+							<td style="width: 3%; vertical-align: text-top;">a)</td>
+							<td>Beregn volumen af det flydende xenon.</td>
+						</tr>
+					</table>
+					<br />
+					Detektoren blev brugt til at bestemme halveringstiden for xenonisotopen <sup style="font-size:65%; line-height: 0.4em; margin-right: 1px;">124</sup>Xe. Isotopen henfalder ved dobbelt elektronindfangning, hvor der udsendes to neutrinoer. Reaktionsskemaet er
+					<br /><br />
+					<img src="files/194089_reaktionsformel_opg3_5.png" alt="" style="width: 22%; margin-left:40%;">
+					<br /><br />
+					<table style="width: 100%;">
+						<tr>
+							<td style="width: 4%; vertical-align: text-top;">&nbsp;</td>
+							<td style="width: 3%; vertical-align: text-top;">b)</td>
+							<td>Bestem <i>Q</i>-værdien for henfaldet af <sup style="font-size:65%; line-height: 0.4em; margin-right: 1px;">124</sup>Xe ud fra masserne af de partikler, der indgår i reaktionen.</td>
+						</tr>
+					</table>
+					<br />
+					Over en periode på 177,7 døgn blev der registreret 130 henfald af <sup style="font-size:65%; line-height: 0.4em; margin-right: 1px;">124</sup>Xe. Massen af <sup style="font-size:65%; line-height: 0.4em; margin-right: 1px;">124</sup>Xe i detektoren var 1,493 kg.
+					<br /><br />
+					<table style="width: 100%;">
+						<tr>
+							<td style="width: 4%; vertical-align: text-top;">&nbsp;</td>
+							<td style="width: 3%; vertical-align: text-top;">c)</td>
+							<td>Bestem halveringstiden for henfaldet af <sup style="font-size:65%; line-height: 0.4em; margin-right: 1px;">124</sup>Xe.</td>
+						</tr>
+					</table>
+					<br /><br /><br /><br />
+				</div>
+
+				<!--Opgave 4-->
+				<div class="PAGE" data-id="7" data-parentid="3" data-layout="0" data-menutekst="Opgave 4">
+					<h1>Opgave 4: Satellitten SPOT-5</h1>
+					<br />
+					<img src="files/194089_billede_opg4.jpg" alt="" style="width: 40%; margin-left:30%;">
+					<br />
+					<div style="font-size: 90%; line-height: 1.1em; width: 80%; margin-left: 10%; margin-right: 10%;">
+						<i>Den franske satellit SPOT-5 tog billeder af Jordens overflade i 13 år. I 2015 blev den overført til en elliptisk bane for at blive skrottet. Her vil den kredse i cirka 45 år, inden den til sidst brænder op i Jordens atmosfære.</i>
+					</div>
+					<br /><br />
+					I oktober 2015 kredsede satellitten SPOT-5 omkring Jorden i en cirkulær bane med radius 7198 km.
+					<br /><br />
+					<table style="width: 100%;">
+						<tr>
+							<td style="width: 4%; vertical-align: text-top;">&nbsp;</td>
+							<td style="width: 3%; vertical-align: text-top;">a)</td>
+							<td>Beregn satellittens omløbstid i oktober 2015.</td>
+						</tr>
+					</table>
+					<br />
+					I december 2015 blev satellittens raketmotor anvendt til at overføre satellitten til en lavere bane. Satellittens masse inden affyring af raketmotoren var <span style="display: inline-block;">2978,9 kg.</span> Ved affyringen blev raketbrændstoffet udsendt med farten <span style="display: inline-block;">2202 m/s</span> fremadrettet i satellittens bevægelsesretning. Satellittens fart blev herved sænket med <span style="display: inline-block;">4,82 m/s.</span>
+					<br /><br />
+					<table style="width: 100%;">
+						<tr>
+							<td style="width: 4%; vertical-align: text-top;">&nbsp;</td>
+							<td style="width: 3%; vertical-align: text-top;">b)</td>
+							<td>Beregn massetabet ved affyringen.</td>
+						</tr>
+					</table>
+					<br />
+					Efter en række affyringer var satellitten overført til en elliptisk bane omkring Jorden. I den elliptiske bane havde satellitten farten <span style="display: inline-block;">7385 m/s,</span> når den befandt sig i afstanden <span style="display: inline-block;">7198 km</span> fra Jordens centrum. Satellittens masse var <span style="display: inline-block;">2898 kg.</span>
+					<br /><br />
+					<table style="width: 100%;">
+						<tr>
+							<td style="width: 4%; vertical-align: text-top;">&nbsp;</td>
+							<td style="width: 3%; vertical-align: text-top;">c)</td>
+							<td>Beregn den halve storakse i den elliptiske bane.</td>
+						</tr>
+					</table>
+					<br /><br /><br /><br />
+				</div>
+
+				<!--Opgave 5-->
+				<div class="PAGE" data-id="8" data-parentid="3" data-layout="0" data-menutekst="Opgave 5">
+					<h1>Opgave 5: Stor gynge</h1>
+					<br />
+					<img src="files/194089_billede_opg5.jpg" alt="" style="width: 40%; margin-left:30%;">
+					<br />
+					<div style="font-size: 90%; line-height: 1.1em; width: 80%; margin-left: 10%; margin-right: 10%;">
+						<i>Ved Queenstown i New Zealand kan man prøve verdens største gynge. Gyngen starter fra en platform <span style="display: inline-block;">280 m</span> over bunden af en kløft, som man svinger henover.</i>
+					</div>
+					<br /><br />
+					Verdens største gynge starter fra en platform over bunden af en kløft.
+					<br />
+					En person på platformen taber sin mobiltelefon ned i kløften.
+					<br /><br />
+					<table style="width: 100%;">
+						<tr>
+							<td style="width: 4%; vertical-align: text-top;">&nbsp;</td>
+							<td style="width: 3%; vertical-align: text-top;">a)</td>
+							<td>Vurdér, hvor lang tid der går inden, telefonens fart når 100 km/h.</td>
+						</tr>
+					</table>
+					<br />
+					I gyngen sidder to personer, og den samlede masse af gyngen og personerne er 190 kg.  
+					<br />
+					Gyngen bliver båret af to liner. Den nederste del af bevægelsen kan betragtes som en del af en jævn cirkelbevægelse med radius <span style="display: inline-block;">120 m.</span> Nederst i bevægelsen kan farten nå helt op på <span style="display: inline-block;">33 m/s.</span>
+					<br /><br />
+					<table style="width: 100%;">
+						<tr>
+							<td style="width: 4%; vertical-align: text-top;">&nbsp;</td>
+							<td style="width: 3%; vertical-align: text-top;">b)</td>
+							<td>Hvor stor er kraften fra hver af de to liner på gyngen nederst i bevægelsen, når farten er 33 m/s?</td>
+						</tr>
+					</table>
+					<br /><br /><br /><br />
+				</div>
+
+				<!--Opgave 6-->
+				<div class="PAGE" data-id="9" data-parentid="3" data-layout="0" data-menutekst="Opgave 6">
+					<h1>Opgave 6: Trampe</h1>
+					<br />
+					<img src="files/194089_billede_opg6.jpg" alt="" style="width: 70%; margin-left:15%;">
+					<br />
+					<div style="font-size: 90%; line-height: 1.1em; text-align:left; width: 80%; margin-left: 10%;">
+						<i>
+							I byen Trondheim har man lavet en cykellift kaldet Trampe på en af byens bakker.
+							<br />
+							Mens man sidder på cyklen, sætter man den ene fod ned på en lille metalplade, der skubber cyklisten op ad bakken.
+						</i>
+					</div>
+					<br /><br />
+					Bilag <i>Trampe</i> er en video med en cyklist, der benytter cykelliften Trampe. Cyklisten og cyklen har tilsammen massen <span style="display: inline-block;">90 kg.</span> Diameteren af cyklens hjul er <span style="display: inline-block;">0,70 m.</span>
+					<br /><br />
+					<table style="width: 100%;">
+						<tr>
+							<td style="width: 4%; vertical-align: text-top;">&nbsp;</td>
+							<td style="width: 3%; vertical-align: text-top;">a)</td>
+							<td>Brug bilaget til at bestemme effekten, hvormed den potentielle energi for cyklist og cykel øges, når cykelliften skubber cyklisten op ad bakken.</td>
+						</tr>
+					</table>
+					<br /><br /><br /><br />
+				</div>
+
+
+				<!--Opgave 7-->
+				<div class="PAGE" data-id="10" data-parentid="3" data-layout="0" data-menutekst="Opgave 7">
+					<h1>Opgave 7: Tændrør</h1>
+					<br />
+					<img src="files/194089_billede_opg7.jpg" alt="" style="width: 40%; margin-left:30%;">
+					<br />
+					<div style="font-size: 90%; line-height: 1.1em; width: 80%; margin-left: 10%; margin-right: 10%;">
+						<i>Tændrør anvendes i motorer til antænding af benzin. I den ene ende af tændrøret skabes en gnist imellem to små tætliggende metalflader. Denne ende af tændrøret skrues ind i motoren, således at gnisten kan antænde benzinen.</i>
+					</div>
+					<br /><br />
+					I et tændrør dannes en gnist på grund af et spændingsfald imellem to parallelle metalplader. Afstanden imellem pladerne er <span style="display: inline-block;">0,65 mm,</span> og spændingsfaldet over dem er <span style="display: inline-block;">17 kV.</span>
+					<br /><br />
+					<table style="width: 100%;">
+						<tr>
+							<td style="width: 4%; vertical-align: text-top;">&nbsp;</td>
+							<td style="width: 3%; vertical-align: text-top;">a)</td>
+							<td>Vurdér størrelsen af det elektriske felt imellem pladerne i tændrøret, når spændingsfaldet er 17 kV.</td>
+						</tr>
+					</table>
+					<br />
+					Ved et eksperiment forbindes de to metalplader i et tændrør til en spole med 1000 vindinger. Spolen anbringes i et homogent magnetfelt, som står vinkelret på spolen. Arealet af spolen er 78,5 cm<sup style="font-size:65%; line-height: 0.4em; margin-right: 1px;">2</sup>.
+					<br /><br />
+					Grafen viser størrelsen af magnetfeltet <i>B</i> i spolen som funktion af tiden <i>t</i> under eksperimentet. I tidsrummet fra <span style="display: inline-block;">20 ms</span> til <span style="display: inline-block;">22 ms</span> dannes en gnist i tændrøret.
+					<br /><br />
+					<div class="svg" style="width: 75%; margin-left:15%;">
+						<canvas width="116" height="100"></canvas>
+						<svg id="eef197e0-4405-4d7b-ab61-0827fd6b3c78" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 987.88 850.13">
+							<image width="988" height="847" xlink:href="files/194089_billede2_opg7.png"/>
+							<text transform="translate(26.07 28.47)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">B / T</text>
+							<text transform="translate(2.8 96.8)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">5,5</text>
+							<text transform="translate(4.25 163.25)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">5,0</text>
+							<text transform="translate(4.25 227.25)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">4,5</text>
+							<text transform="translate(3.25 293.25)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">4,0</text>
+							<text transform="translate(4.25 358.25)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">3,5</text>
+							<text transform="translate(5.05 424.04)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">3,0</text>
+							<text transform="translate(2.45 488.93)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">2,5</text>
+							<text transform="translate(4.26 554.04)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">2,0</text>
+							<text transform="translate(3.25 620.25)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">1,5</text>
+							<text transform="translate(2.05 683.74)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">1,0</text>
+							<text transform="translate(3.32 750.58)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">0,5</text>
+							<text transform="translate(3.88 813.69)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">0,0</text>
+							<text transform="translate(51.75 838.42)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">0</text>
+							<text transform="translate(114.86 838.37)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">2</text>
+							<text transform="translate(181.48 837.72)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">4</text>
+							<text transform="translate(245.8 837.83)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">6</text>
+							<text transform="translate(310.91 837.18)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">8</text>
+							<text transform="translate(365.32 837.47)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">10</text>
+							<text transform="translate(431.29 838.07)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">12</text>
+							<text transform="translate(495.8 839.42)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">14</text>
+							<text transform="translate(561.67 837.47)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">16</text>
+							<text transform="translate(625.94 839.42)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">18</text>
+							<text transform="translate(691.99 837.42)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">20</text>
+							<text transform="translate(758.1 838.42)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">22</text>
+							<text transform="translate(822.32 838.18)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">24</text>
+							<text transform="translate(904.78 817.66)" style="font-size: 33px;font-family: ArialMT, Arial;fill:rgba(0,0,0,0);">t / ms</text>
+						</svg>
+					</div>
+					<br /><br />
+					<table style="width: 100%;">
+						<tr>
+							<td style="width: 4%; vertical-align: text-top;">&nbsp;</td>
+							<td style="width: 3%; vertical-align: text-top;">b)</td>
+							<td>Bestem størrelsen af det inducerede spændingsfald i spolen, når der dannes en gnist i tændrøret.</td>
+						</tr>
+					</table>
+					<br /><br /><br /><br />
+				</div>
+
+				<!--Mellemrum-->
+				<div class="PAGE" data-id="11" data-parentid="0" data-layout="0" data-menutekst=""></div>
+
+				<!--Bilag-->
+				<div class="PAGE" data-id="12" data-parentid="0" data-layout="0" data-menutekst="Bilag">
+					<h1>Bilag</h1>
+					<br />
+					<script>
+						$(function () {
+							$(".downloadFile").on("click", function () {
+								var href = $(this).attr("data-href");
+								window.open(href, '_blank');
+							});
+						});
+					</script>
+					<style>
+						span.downloadFile {
+							cursor: pointer;
+							color: blue;
+							text-decoration: underline;
+						}
+					</style>
+					<a href="files/194089_bilag_solcelle.xlsx" target="_blank">Bilag til opgave 2:</a> Solcelle.xlsx
+					<br /><br />
+					<a href="files/194089_bilag_trampe.zip" target="_blank">Bilag til opgave 6:</a> Trampe.mp4
+					<br /><br /><br /><br />
+				</div>
+
+				<!--Mellemrum-->
+				<div class="PAGE" data-id="13" data-parentid="0" data-layout="0" data-menutekst=""></div>
+
+
+				<!--Billedhenvisninger-->
+				<div class="PAGE" data-id="14" data-parentid="0" data-layout="0" data-menutekst="Billedhenvisninger">
+					<h1>Billedhenvisninger</h1>
+					<br />
+					Opgave 1:
+					<br />
+					https://www.cool-mist.com/
+					<br /><br />
+					Opgave 2:
+					<br />
+					https://onoe-design.dk/
+					<br />
+					banebrydende-solcelle-materiale/
+					<br /><br />
+					Opgave 3:
+					<br />
+					XENON collaboration, Schweiz.
+					<br /><br />
+					Opgave 5:
+					<br />
+					https://brookearoundtown.com/the-worlds-largest-swing-nevis-swing-queenstown-new-zealand
+					<br /><br />
+					Opgave 6:
+					<br />
+					Billede: https://opensourcelab.dfki.de/cyclocable-trondheims-lift-for-bicycles/
+					<br />
+					Video: https://www.youtube.com/watch?v=rlf-bJZa2-8
+					<br /><br />
+					Opgave 7:
+					<br />
+					https://www.thansen.dk
+					<br /><br /><br /><br />
+				</div>
+
+
+
+			</div> <!-- END CONTENT -->
+		</div> <!-- END MAIN -->
+		<div id="bottomMenu"></div>
+	</div>
+</body>
+
+</html>
